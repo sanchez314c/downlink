@@ -1,0 +1,16 @@
+node_modules/
+dist/
+out/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+resources/python/
+.DS_Store
+*.log
+archive/
+release/
+!.env.example
+.venv/
+venv/
