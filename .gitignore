@@ -14,3 +14,9 @@ release/
 !.env.example
 .venv/
 venv/
+
+# Local archives, state, and secrets
+.env.local
+.env.*.local
+*.backup.*
+*.sqlite3-journal
